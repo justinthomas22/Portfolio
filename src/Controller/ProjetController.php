@@ -48,15 +48,20 @@ class ProjetController extends AbstractController
                 'github' => 'https://github.com/armandddev/11_Doc2Quiz',
             ],
             'r203' => [
-                'titre' => 'Projet R2.03',
-                'image' => null,
-                'description' => 'Projet de programmation orientée objet en Java.',
-                'presentation' => "",
-                'competences' => "",
-                'technologies' => ['Java'],
-                'temps' => 'À compléter',
+                'titre' => 'PokemonVue',
+                'image' => 'PokemonVue.png',
+                'description' => "Développement d'une application web interactive permettant de créer des decks de cartes Pokémon et de participer à des parties multijoueurs en temps réel.",
+                'presentation' => "Dans le cadre d'un TP encadré en BUT Informatique, développement d'une application web dédiée au jeu de cartes Pokémon permettant aux utilisateurs de créer leurs propres decks et de participer à des parties multijoueurs.\n",
+                'competences' => "- Développement d'une application web avec Vue.js.\n" .
+                    "- Utilisation de TypeScript pour structurer le code.\n" .
+                    "- Consommation d'une API REST.\n" .
+                    "- Communication en temps réel avec Socket.io.\n" .
+                    "- Conception d'interfaces utilisateur interactives.\n" .
+                    "- Utilisation de Docker pour l'environnement de développement.",
+                'technologies' => ['Vue.js', 'TypeScript', 'API REST', 'Socket.io', 'Docker'],
+                'temps' => 'Environ 35 heures',
                 'personnes' => 1,
-                'github' => 'https://github.com/justinthomas22/R2.03',
+                'github' => 'https://github.com/justinthomas22/PokemonVue',
             ],
         ];
 
