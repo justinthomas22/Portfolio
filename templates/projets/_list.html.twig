@@ -1,0 +1,76 @@
+<section class="projets-section" id="projets">
+
+    <div class="projets-heading">
+        <div>
+            <p class="subtitle">MES RÉALISATIONS</p>
+            <h2>Mes projets</h2>
+        </div>
+        <p class="projets-intro">
+            Des projets réalisés pendant mon BUT Informatique.
+        </p>
+    </div>
+
+    <div class="projets-liste">
+        <article class="projet-ligne">
+            <div class="projet-contenu">
+                <p class="projet-meta"><span>01</span> Web &amp; données</p>
+                <h3>Application web API Vélo</h3>
+                <p class="projet-description">Consultation de données sportives, statistiques et prédictions à partir de résultats historiques.</p>
+                <p class="projet-technologies">
+                    <span>Node.js</span>
+                    <span>PHP</span>
+                    <span>API REST</span>
+                    <span>PostgreSQL</span>
+                </p>
+                <a href="{{ path('projet_detail', {id: 'application-gestion'}) }}" class="btn-projet">
+                    Voir le projet <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="projet-visuel">
+                <img src="{{ asset('images/site_API.png') }}" alt="Aperçu de l'application web API Vélo" loading="lazy">
+            </div>
+        </article>
+
+        <article class="projet-ligne">
+            <div class="projet-contenu">
+                <p class="projet-meta"><span>02</span> IA &amp; pédagogie</p>
+                <h3>Doc2Quiz</h3>
+                <p class="projet-description">Un outil pédagogique qui transforme des supports de cours en questionnaires interactifs.</p>
+                <p class="projet-technologies">
+                    <span>Python</span>
+                    <span>Ollama</span>
+                    <span>Gradio</span>
+                    <span>NoSQL</span>
+                </p>
+                <a href="{{ path('projet_detail', {id: 'doc2quiz'}) }}" class="btn-projet">
+                    Voir le projet <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="projet-visuel">
+                <img src="{{ asset('images/Doc2Quiz.png') }}" alt="Aperçu de l'application pédagogique Doc2Quiz" loading="lazy">
+            </div>
+        </article>
+
+        <article class="projet-ligne">
+            <div class="projet-contenu">
+                <p class="projet-meta"><span>03</span> Web &amp; temps réel</p>
+                <h3>PokemonVue</h3>
+                <p class="projet-description">Création de decks de cartes et parties multijoueurs en temps réel dans une application web interactive.</p>
+                <p class="projet-technologies">
+                    <span>Vue.js</span>
+                    <span>TypeScript</span>
+                    <span>API REST</span>
+                    <span>Socket.io</span>
+                </p>
+                <a href="{{ path('projet_detail', {id: 'r203'}) }}" class="btn-projet">
+                    Voir le projet <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="projet-visuel">
+                <img src="{{ asset('images/PokemonVue.png') }}" alt="Aperçu de l'application de jeu de cartes PokemonVue" loading="lazy">
+            </div>
+        </article>
+
+    </div>
+
+</section>

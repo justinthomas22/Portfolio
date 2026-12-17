@@ -15,13 +15,27 @@
 
         <div class="nav-links">
             <a href="{{ path('app_home') }}#accueil">Accueil</a>
-            <a href="{{ path('app_home') }}#parcours">À propos</a>
-            <a href="{{ path('app_home') }}#competences">Compétences</a>
-            <a href="{{ path('app_home') }}#projets">Projets</a>
+            <a href="{{ path('app_about') }}">À propos</a>
+            <a href="{{ path('app_about') }}#competences">Compétences</a>
+            <a href="{{ path('app_projects') }}">Projets</a>
             <a href="{{ path('app_contact') }}">Contact</a>
             <a href="{{ path('app_cv') }}" class="nav-cv">CV</a>
-            <a href="#" data-locale="fr" lang="fr">FR</a>
-            <a href="#" data-locale="en" lang="en">EN</a>
+            <a href="#" class="nav-language" data-locale="fr" lang="fr" aria-label="Passer en français" title="Français">
+                <svg viewBox="0 0 30 20" aria-hidden="true">
+                    <rect width="10" height="20" fill="#0055A4"/>
+                    <rect x="10" width="10" height="20" fill="#FFFFFF"/>
+                    <rect x="20" width="10" height="20" fill="#EF4135"/>
+                </svg>
+            </a>
+            <a href="#" class="nav-language" data-locale="en" lang="en" aria-label="Switch to English" title="English">
+                <svg viewBox="0 0 30 20" aria-hidden="true">
+                    <rect width="30" height="20" fill="#012169"/>
+                    <path d="M0 0 30 20M30 0 0 20" stroke="#FFFFFF" stroke-width="4"/>
+                    <path d="M0 0 30 20M30 0 0 20" stroke="#C8102E" stroke-width="1.5"/>
+                    <path d="M15 0v20M0 10h30" stroke="#FFFFFF" stroke-width="6"/>
+                    <path d="M15 0v20M0 10h30" stroke="#C8102E" stroke-width="3"/>
+                </svg>
+            </a>
         </div>
     </nav>
 </header>

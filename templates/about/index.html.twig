@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}À propos - Mon Portfolio{% endblock %}
+
+{% block body %}
+<section class="page-intro">
+    <p class="subtitle">À PROPOS</p>
+    <h1>Mon parcours en informatique</h1>
+    <p>Ma formation, les compétences que je développe et les outils qui m'accompagnent.</p>
+</section>
+
+{% include 'about/_parcours.html.twig' %}
+{% include 'about/_competences.html.twig' %}
+{% include 'about/_environment.html.twig' %}
+
+<script>
+    const desktop = document.querySelector("[data-interactive-desktop]");
+    if (desktop) {
+        desktop.querySelectorAll("[data-desktop-source]").forEach(button => {
+            button.addEventListener("click", () => {
+                const source = desktop.querySelector(`#${button.dataset.desktopSource}`);
+                if (!source) {
+                    throw new Error(`Fiche introuvable : ${button.dataset.desktopSource}`);
+                }
+
+                desktop.querySelector("[data-desktop-category]").textContent =
+                    source.querySelector(".desktop-source-category").textContent;
+                desktop.querySelector("[data-desktop-title]").textContent =
+                    source.querySelector("h3").textContent;
+                desktop.querySelector("[data-desktop-description]").textContent =
+                    source.querySelector("p:last-child").textContent;
+
+                desktop.querySelectorAll("[data-desktop-source]").forEach(item => {
+                    item.setAttribute("aria-pressed", String(item === button));
+                });
+            });
+        });
+    }
+</script>
+{% endblock %}
